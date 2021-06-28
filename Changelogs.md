@@ -1,5 +1,5 @@
 1.1
-* added mod image
+* Added mod image
 
 1.0
-* Initial Commit
+* Initial commit
